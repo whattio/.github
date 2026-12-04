@@ -10,6 +10,7 @@
 [![Discover whatt.io](https://img.shields.io/badge/Discover-discover.whattio.com-14b8a6?style=for-the-badge)](https://discover.whattio.com/#/)
 [![YouTube Playlists](https://img.shields.io/badge/YouTube-@whattio_Playlists-ef4444?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@whattio/playlists)
 [![Live Mesh Map](https://img.shields.io/badge/Live_RF_Map-mesh.whattio.me-0ea5e9?style=for-the-badge)](https://mesh.whattio.me)
+[![Newsroom](https://img.shields.io/badge/News_%26_Updates-news.whattio.com-f59e0b?style=for-the-badge)](https://news.whattio.com/)
 [![Asgaard OS](https://img.shields.io/badge/Asgaard_OS-asgaard.whattio.me-1e293b?style=for-the-badge)](https://asgaard.whattio.me)
 
 </div>
@@ -36,6 +37,7 @@ Through its integrated innovation and autonomous production labs, whatt.io bridg
 | 🧭 **[discover.whattio.com](https://discover.whattio.com/#/)** | Interactive information portal covering EU ESPR, CIRPASS-2, NFC authentication, and circular product intelligence. |
 | 📺 **[YouTube — @whattio Playlists](https://www.youtube.com/@whattio/playlists)** | Live hardware demos, Asgaard & Reticulum deep dives, NFC/DPP workflows, and engineering walkthroughs. |
 | 📡 **[mesh.whattio.me](https://mesh.whattio.me)** | Live global RF operations map (~99,000+ RNS, MeshCore & Meshtastic nodes), A→B LoRa link calculator, and Radio Field Guide. |
+| 📰 **[news.whattio.com](https://news.whattio.com/)** | Latest announcements, EU ESPR / CIRPASS-2 insights, hardware releases, and whatt.io press updates. |
 
 ---
 
@@ -128,5 +130,6 @@ We are actively looking for **partners, radio/Reticulum builders, and industrial
 - 🚀 **Apps & Direct Install:** [whattio.app](https://whattio.app)
 - 🧭 **Information & Interactive DPP Portal:** [discover.whattio.com](https://discover.whattio.com/#/)
 - 📺 **Video Demos & Playlists:** [youtube.com/@whattio/playlists](https://www.youtube.com/@whattio/playlists)
+- 📰 **Newsroom & Press:** [news.whattio.com](https://news.whattio.com/)
 - 🌐 **Asgaard Agentic OS:** [asgaard.whattio.me](https://asgaard.whattio.me)
 - 💼 **Partnerships & Enterprise Inquiries:** [whatt.io](https://whatt.io) · `info@whatt.io`
