@@ -9,15 +9,16 @@
 ### Free & Open-Source DPP Tools First
 Whether you are a manufacturer preparing for **EU ESPR (Regulation (EU) 2024/1781)**, a sustainability engineer screening **Substances of Concern (REACH / SVHC / RoHS)** and **Critical Raw Materials (CRMA)**, or a developer building **CIRPASS-2 JSON-LD** and **GS1 Digital Link / EPCIS 2.0** pipelines, our goal is to give the entire industry **practical, free, open-source DPP apps and tools** you can run in minutes—with zero lock-in and native `/api/mcp` support for AI agents.
 
-### About whatt.io & Lostboyslab
-**whatt.io** is a bleeding-edge software company driving the future of digital product innovation with its comprehensive **Digital Product Passport (DPP)** platform ([discover.whattio.com](https://discover.whattio.com/#/)). As an active participant in the **CIRPASS-2** project, whatt.io ensures full alignment with EU standards (ESPR, EU Battery Regulation, GS1 Digital Link & EPCIS 2.0), revolutionizing how products are reused, repaired, refurbished, and recycled. Our cloud-based DPP platform leverages **Web3 (Polygon)**, **NFC hardware**, and **AI**—including our **Dolores AI** interface—to deliver instant access to critical product data, secure NFC-based authentication, verifiable digital ownership, and seamless spare parts ordering.
+### About whatt.io
+**whatt.io** is a sovereign European deep-tech company building **Asgaard**, the Sovereign Agentic OS for Digital Product Passports (DPP), Product Content Management, and circular industrial intelligence.
 
-**Lostboyslab** serves as the innovation and production arm, operating **autonomous additive manufacturing labs** where physical products are embedded with whatt.io’s Digital Product Passports—combining cloud computing, blockchain, AI, and advanced 3D printing to protect IP, enable local production, eliminate waste, and combat plastic pollution.
+As an active participant in the European Union's **CIRPASS-2** initiative, whatt.io aligns product data infrastructure directly with emerging EU ESPR, EN 18219/18220, GS1 Digital Link, EPCIS 2.0, Substances of Concern (SoC), and Critical Raw Materials (CRMA) mandates.
 
-**Extending the Mission to Zero-IP Sovereignty:** Built on the exact same EU ESPR & CIRPASS-2 data standards, our open-core sovereign stack adds **Asgaard** (Sovereign Agentic AI OS), **Citadel** (0-port Debian/Ubuntu Linux enclaves), **BIFROST** (*Zero-IP Ghost Browser · Powered by Reticulum*), and **IronPass & IronPass Ledger** (NXP NTAG 424 DNA + hash-chained GS1 EPCIS 2.0) so industrial OEMs, critical infrastructure, and defense teams can **own their hardware, own their keys, and own their data**.
+Moving beyond passive cloud registries, whatt.io unites autonomous AI agent orchestration, verifiable cryptographic NFC authentication, blockchain anchoring (Polygon), and full-spectrum sovereign deployment — spanning enterprise SaaS, customer-owned databases, local AI clusters, and embodied edge hardware.
+
+Through its integrated innovation and autonomous production labs, whatt.io bridges software intelligence with physical manufacturing, embedding verifiable digital identities directly into real-world products at the point of creation. Our mission is to replace opaque supply chains and disposable manufacturing with sovereign, verifiable product intelligence — extending product lifecycles, protecting intellectual property, and turning regulatory compliance into a lasting competitive advantage.
 
 We build **open-core** so CISOs, security teams, and EU regulators can inspect every line of our compliance engines, wire transport, and browser—while enterprises partner with **whatt.io** for turnkey sovereign appliances, 15-year ESPR passport registries, hardware NFC silicon provisioning, and **Asgaard Enterprise**.
-
 ---
 
 ### Core Focus Areas
@@ -61,6 +62,7 @@ Standard HTTPS browsers expose DNS queries, IP addresses, TLS SNI hostnames, coo
 | :--- | :--- | :--- |
 | [`citadel-rns-rs`](https://github.com/whattio/citadel-rns-rs) | **MIT** | Clean-room MIT Rust Reticulum HTTP-over-Reticulum vault daemon, `FastTcp` (`TCP_NODELAY` + $O(1)$ HDLC), and in-process client library. |
 | [`bifrost`](https://github.com/whattio/bifrost) | **AGPLv3 + Commercial** | **BIFROST — The Reticulum Ghost Browser** (`bifrost://` & `ironpass://`): 0-port Rust browser, local Ed25519 + GS1 EPCIS 2.0 IronPass Ledger verifier, built-in offline showcase & Ubuntu `.deb` installer. |
+| [`bifrost-mesh-map`](https://github.com/whattio/bifrost-mesh-map) | **AGPLv3 + Commercial** | **Bifrost Mesh Map** ([mesh.whattio.me](https://mesh.whattio.me)): Unified RF operations map (~99k live RNS, MeshCore & Meshtastic nodes), A→B LoRa link budget calculator, global spectrum HUD, interactive Radio Field Guide & native `/api/mcp` server. |
 
 ---
 
