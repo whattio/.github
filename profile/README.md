@@ -81,7 +81,7 @@ Through its integrated innovation and autonomous production labs, whatt.io bridg
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/whattio/soc-shield">
-        <img src="https://raw.githubusercontent.com/whattio/soc-shield/main/docs/screenshots/soc-shield-matrix.jpg" alt="SoC-Shield Multi-Regional Substances of Concern Matrix" />
+        <img src="https://raw.githubusercontent.com/whattio/.github/main/profile/assets/soc-shield-matrix-dark.jpg" alt="SoC-Shield Multi-Regional Substances of Concern Matrix" />
       </a>
       <br />
       <strong><a href="https://github.com/whattio/soc-shield">SoC-Shield v1.0.0</a></strong> — 2,747 agency-verified ECHA/OEHHA/PubChem chemicals, CIRPASS-2 JSON-LD &amp; 12 MCP tools (<a href="https://soc.product-passports.eu">soc.product-passports.eu</a>)
