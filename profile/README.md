@@ -38,8 +38,8 @@ Through its integrated innovation and autonomous production labs, whatt.io bridg
 | 🧭 **[discover.whattio.com](https://discover.whattio.com/#/)** | Interactive information portal covering EU ESPR, CIRPASS-2, NFC authentication, and circular product intelligence. |
 | 📺 **[YouTube — @whattio Playlists](https://www.youtube.com/@whattio/playlists)** | Live hardware demos, Asgaard & Reticulum deep dives, NFC/DPP workflows, and engineering walkthroughs. |
 | 📡 **[mesh.whattio.me](https://mesh.whattio.me)** | Live global RF operations map (~99,000+ RNS, MeshCore & Meshtastic nodes), A→B LoRa link calculator, and Radio Field Guide. |
-| 📄 **[research.whattio.me](https://research.whattio.me/)** | Open scientific & technical whitepapers (`WIO-WP-2026-004`, EU ESPR, Substances of Concern, and ISO 20435 architectures). |
-| 📰 **[news.whattio.com](https://news.whattio.com/)** | Latest announcements, EU ESPR / CIRPASS-2 insights, hardware releases, and whatt.io press updates. |
+| 📄 **[research.whattio.me](https://research.whattio.me/)** | Open scientific & technical whitepapers (`WIO-WP-2026-004`, `WIO-WP-2026-029`, EU ESPR, CRMA, Substances of Concern, and ISO 20435 architectures). |
+| 📰 **[news.whattio.com](https://news.whattio.com/)** | Latest announcements, downloadable **[Executive Papers](https://news.whattio.com/executive-papers)** (6-page A4 briefings), EU ESPR / CIRPASS-2 insights, and press updates. |
 
 ---
 
@@ -94,6 +94,22 @@ Through its integrated innovation and autonomous production labs, whatt.io bridg
       <strong>Dark Slate Material Specimen Pack</strong> — 18 offline chemical specimen WebPs + 1-click PubChem 2D structure toggle (<a href="https://research.whattio.me/papers/soc-shield-multi-regional-chemical-intelligence-dpp">WIO-WP-2026-004</a>)
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/whattio/crm-database">
+        <img src="https://raw.githubusercontent.com/whattio/.github/main/profile/assets/crm-matrix-dark.jpg" alt="CRM Database Multi-Regional Critical Raw Materials & Permanent Magnets Matrix" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/whattio/crm-database">CRM Database v1.0.0</a></strong> — EU CRMA 2024/1252 (35 records), Arts. 28 &amp; 29 Permanent Magnet Auditor, SHA-256 PM-DPP &amp; 12 MCP tools (<a href="https://crm.product-passports.eu">crm.product-passports.eu</a>)
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/whattio/crm-database">
+        <img src="https://raw.githubusercontent.com/whattio/crm-database/main/docs/screenshots/crm-specimens-dark-slate.jpg" alt="35 Offline Dark Slate CRM Metallurgical, Mineral & Noble-Gas Specimens" />
+      </a>
+      <br />
+      <strong>35-Material Dark Slate Specimen Pack</strong> — Rare earths, strategic metals, fluorite &amp; helium (<a href="https://github.com/whattio/crm-database/blob/main/docs/CRM_Database_Executive_Summary.pdf">Exec PDF</a> · <a href="https://research.whattio.me/papers/crm-database-eu-crma-permanent-magnet-dpp">WIO-WP-2026-029</a>)
+    </td>
+  </tr>
 </table>
 
 ---
@@ -125,6 +141,7 @@ flowchart LR
 
 | Repository | License | Description |
 | :--- | :--- | :--- |
+| **[`crm-database`](https://github.com/whattio/crm-database)** | **AGPLv3 + Commercial** | EU CRMA 2024/1252 Critical & Strategic Raw Materials engine (`35` records), Articles 28 & 29 Permanent Magnet Auditor (`> 0.2 kg`, 4 magnet families), SHA-256 CIRPASS-2 PM-DPP exporter, [6-Page Exec PDF](https://github.com/whattio/crm-database/blob/main/docs/CRM_Database_Executive_Summary.pdf) & 12 `/api/mcp` tools. |
 | **[`soc-shield`](https://github.com/whattio/soc-shield)** | **AGPLv3 + Commercial** | Multi-regional Substances of Concern compliance engine (`2,747` verified ECHA SVHC/POPs/Annex XVII, EU RoHS, OEHHA Prop 65 & NIH PubChem records, 0 synthetic rows), CIRPASS-2/SCIP exporter & 12 `/api/mcp` tools. |
 | **[`bifrost-mesh-map`](https://github.com/whattio/bifrost-mesh-map)** | **AGPLv3 + Commercial** | Unified RF operations map ([mesh.whattio.me](https://mesh.whattio.me)) for Pure RNS, MeshCore & Meshtastic (~99k live nodes), A→B LoRa link calculator, Radio Field Guide & `/api/mcp`. |
 | **[`bifrost`](https://github.com/whattio/bifrost)** | **AGPLv3 + Commercial** | **BIFROST — Zero-IP Ghost Browser · Powered by Reticulum** (`bifrost://` & `ironpass://`) with local Ed25519 + GS1 EPCIS 2.0 verifier. |
