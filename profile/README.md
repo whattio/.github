@@ -68,7 +68,7 @@ Through its integrated innovation and autonomous production labs, whatt.io bridg
         <img src="https://raw.githubusercontent.com/whattio/AI-vision-app/main/docs/images/hero-5-sensors.jpg" alt="AI Vision 5-Sensor DPP Capture" />
       </a>
       <br />
-      <strong><a href="https://github.com/whattio/AI-vision-app">AI Vision App</a></strong> — 5-Sensor DPP Carrier Lens (QR, Serial, AI Vision, GTIN, ASIN)
+      <strong><a href="https://github.com/whattio/AI-vision-app">AI Vision App</a></strong> — 5-Sensor DPP Carrier Lens (QR, Serial, AI Vision, GTIN, ASIN · <a href="https://github.com/whattio/AI-vision-app/blob/main/docs/AI_Vision_App_Executive_Summary.pdf">Exec PDF</a> · <a href="https://research.whattio.me/papers/beyond-the-new-sticker-ai-vision-dpp">WIO-WP-2026-001</a>)
     </td>
     <td width="50%" align="center">
       <a href="https://whattio.app">
@@ -91,7 +91,7 @@ Through its integrated innovation and autonomous production labs, whatt.io bridg
         <img src="https://raw.githubusercontent.com/whattio/soc-shield/main/docs/screenshots/soc-shield-specimens-mosaic.webp" alt="SoC-Shield Offline 18-Archetype Dark Slate Specimen Pack" />
       </a>
       <br />
-      <strong>Dark Slate Material Specimen Pack</strong> — 18 offline chemical specimen WebPs + 1-click PubChem 2D structure toggle (<a href="https://research.whattio.me/papers/soc-shield-multi-regional-chemical-intelligence-dpp">WIO-WP-2026-004</a>)
+      <strong>Dark Slate Material Specimen Pack</strong> — 18 offline chemical specimen WebPs + 1-click PubChem 2D structure toggle (<a href="https://github.com/whattio/soc-shield/blob/main/docs/SoC_Shield_Executive_Summary.pdf">Exec PDF</a> · <a href="https://research.whattio.me/papers/soc-shield-multi-regional-chemical-intelligence-dpp">WIO-WP-2026-004</a>)
     </td>
   </tr>
   <tr>
@@ -142,12 +142,12 @@ flowchart LR
 | Repository | License | Description |
 | :--- | :--- | :--- |
 | **[`crm-database`](https://github.com/whattio/crm-database)** | **AGPLv3 + Commercial** | EU CRMA 2024/1252 Critical & Strategic Raw Materials engine (`35` records), Articles 28 & 29 Permanent Magnet Auditor (`> 0.2 kg`, 4 magnet families), SHA-256 CIRPASS-2 PM-DPP exporter, [6-Page Exec PDF](https://github.com/whattio/crm-database/blob/main/docs/CRM_Database_Executive_Summary.pdf) & 12 `/api/mcp` tools. |
-| **[`soc-shield`](https://github.com/whattio/soc-shield)** | **AGPLv3 + Commercial** | Multi-regional Substances of Concern compliance engine (`2,747` verified ECHA SVHC/POPs/Annex XVII, EU RoHS, OEHHA Prop 65 & NIH PubChem records, 0 synthetic rows), CIRPASS-2/SCIP exporter & 12 `/api/mcp` tools. |
+| **[`soc-shield`](https://github.com/whattio/soc-shield)** | **AGPLv3 + Commercial** | Multi-regional Substances of Concern compliance engine (`2,747` verified ECHA SVHC/POPs/Annex XVII, EU RoHS, OEHHA Prop 65 & NIH PubChem records, 0 synthetic rows), CIRPASS-2/SCIP exporter, [6-Page Exec PDF](https://github.com/whattio/soc-shield/blob/main/docs/SoC_Shield_Executive_Summary.pdf) & 12 `/api/mcp` tools. |
 | **[`bifrost-mesh-map`](https://github.com/whattio/bifrost-mesh-map)** | **AGPLv3 + Commercial** | Unified RF operations map ([mesh.whattio.me](https://mesh.whattio.me)) for Pure RNS, MeshCore & Meshtastic (~99k live nodes), A→B LoRa link calculator, Radio Field Guide & `/api/mcp`. |
 | **[`bifrost`](https://github.com/whattio/bifrost)** | **AGPLv3 + Commercial** | **BIFROST — Zero-IP Ghost Browser · Powered by Reticulum** (`bifrost://` & `ironpass://`) with local Ed25519 + GS1 EPCIS 2.0 verifier. |
 | **[`citadel-rns-rs`](https://github.com/whattio/citadel-rns-rs)** | **MIT** | Clean-room MIT Rust zero-port Reticulum HTTP-over-Reticulum transport stack & client library. |
 | **[`bifrost-esp32`](https://github.com/whattio/bifrost-esp32)** | **MIT** | Clean-room MIT C++ SDK, CHT2/HDLC codec & PlatformIO examples connecting ESP32-S3 sensors and cameras to BIFROST over Reticulum. |
-| **[`AI-vision-app`](https://github.com/whattio/AI-vision-app)** | **AGPLv3 + Commercial** | Sovereign 5-sensor DPP carrier lens resolving QR, Serial, AI Vision, GTIN & ASIN into Digital Product Passports. |
+| **[`AI-vision-app`](https://github.com/whattio/AI-vision-app)** | **AGPLv3 + Commercial** | Sovereign 5-sensor DPP carrier lens resolving QR, Serial, AI Vision, GTIN & ASIN into Digital Product Passports ([6-Page Exec PDF](https://github.com/whattio/AI-vision-app/blob/main/docs/AI_Vision_App_Executive_Summary.pdf) & 7 `/api/mcp` tools). |
 
 ### Three Ways to Use Our Software
 
